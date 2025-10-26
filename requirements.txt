@@ -1,0 +1,7 @@
+opencv-python
+numpy
+Pillow
+cvzone
+opencv-python
+numpy
+cvzone
